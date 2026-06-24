@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-06-23 07:00",
+  "note": "サンプルデータです。AI(Dify/Claude)を接続すると、PDFを読んで生成した本物の見出し・要約に置き換わります。",
+  "items": [
+    {
+      "id": "1261058", "date": "06/23", "time": "16:00",
+      "company_name": "セキチュー", "company_code": "9971", "market": "プライム",
+      "doc_type": "決算",
+      "ai_headline": "3-5月期(1Q)経常は23%増益で着地",
+      "ai_summary": "第1四半期の経常利益は前年同期比23%増となり、堅調な滑り出し。通期予想は据え置きだが、進捗率は計画を上回るペース。",
+      "sentiment": "positive", "metric_label": "1Q経常", "metric_value": "+23.0%",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260623578921.pdf"
+    },
+    {
+      "id": "1261059", "date": "06/23", "time": "16:00",
+      "company_name": "ポラリスHD", "company_code": "3010", "market": "スタンダード",
+      "doc_type": "修正",
+      "ai_headline": "今期配当を5円増額修正",
+      "ai_summary": "通期の配当予想を1株あたり5円増額。業績の上振れを受けた株主還元の強化で、増配は2期連続。",
+      "sentiment": "positive", "metric_label": "配当修正", "metric_value": "+5円",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260623578903.pdf"
+    },
+    {
+      "id": "1261060", "date": "06/23", "time": "15:30",
+      "company_name": "ハローズ", "company_code": "2742", "market": "プライム",
+      "doc_type": "決算",
+      "ai_headline": "3-5月期(1Q)経常は10%減益で着地",
+      "ai_summary": "第1四半期の経常利益は前年同期比10%減。原材料高と販管費の増加が利益を圧迫。通期計画に対する進捗はやや遅れ。",
+      "sentiment": "negative", "metric_label": "1Q経常", "metric_value": "-10.0%",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260623578112.pdf"
+    },
+    {
+      "id": "1261061", "date": "06/23", "time": "15:30",
+      "company_name": "アスカ", "company_code": "7227", "market": "スタンダード",
+      "doc_type": "決算",
+      "ai_headline": "上期経常は32%増益で上振れ着地",
+      "ai_summary": "上半期の経常利益は前年同期比32%増で、従来予想を上回って着地。主力事業の販売が好調に推移。",
+      "sentiment": "positive", "metric_label": "上期経常", "metric_value": "+32.0%",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260623578140.pdf"
+    },
+    {
+      "id": "1261062", "date": "06/23", "time": "15:30",
+      "company_name": "ソフトテック", "company_code": "4726", "market": "グロース",
+      "doc_type": "修正",
+      "ai_headline": "今期配当を5円増額修正",
+      "ai_summary": "通期の1株配当予想を5円引き上げ。利益見通しの改善を背景に、初の増配を実施する方針。",
+      "sentiment": "positive", "metric_label": "配当修正", "metric_value": "+5円",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260623578155.pdf"
+    },
+    {
+      "id": "1261063", "date": "06/23", "time": "15:00",
+      "company_name": "東京汽", "company_code": "1941", "market": "プライム",
+      "doc_type": "修正",
+      "ai_headline": "非開示だった今期経常は赤字転落、配当は30円実施",
+      "ai_summary": "未定としていた今期の経常損益が赤字に転落する見通し。一方で未定だった配当は1株30円を実施する方針を示した。",
+      "sentiment": "negative", "metric_label": "配当実施", "metric_value": "30円",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260623578160.pdf"
+    },
+    {
+      "id": "1261064", "date": "06/23", "time": "16:30",
+      "company_name": "日本調理機", "company_code": "2961", "market": "スタンダード",
+      "doc_type": "修正",
+      "ai_headline": "株式分割に伴い配当予想を修正",
+      "ai_summary": "株式分割の実施にあわせ、分割後ベースで配当予想を修正。実質的な増減配はなく、株主還元の方針に変更はない。",
+      "sentiment": "neutral", "metric_label": "配当修正", "metric_value": "-",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260623578170.pdf"
+    },
+    {
+      "id": "1261065", "date": "06/23", "time": "15:30",
+      "company_name": "サンリオ", "company_code": "8136", "market": "プライム",
+      "doc_type": "決算",
+      "ai_headline": "今期経常は14%増で3期連続最高益、前期配当を3円増額・今期は実質増配",
+      "ai_summary": "今期の経常利益は前年比14%増の見通しで、3期連続の過去最高益を更新へ。前期配当を3円増額し、今期も実質増配となる見込み。",
+      "sentiment": "positive", "metric_label": "経常", "metric_value": "+14.0%",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260623578180.pdf"
+    },
+    {
+      "id": "1261066", "date": "06/22", "time": "16:00",
+      "company_name": "オーケストラ", "company_code": "6533", "market": "グロース",
+      "doc_type": "修正",
+      "ai_headline": "今期配当を17円増額修正",
+      "ai_summary": "通期の配当予想を1株あたり17円の大幅増額に修正。好調な業績進捗を受けた還元強化。",
+      "sentiment": "positive", "metric_label": "配当修正", "metric_value": "+17円",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260622578190.pdf"
+    },
+    {
+      "id": "1261067", "date": "06/22", "time": "13:00",
+      "company_name": "あさひ", "company_code": "3333", "market": "プライム",
+      "doc_type": "決算",
+      "ai_headline": "3-5月期(1Q)経常は8%減益で着地",
+      "ai_summary": "第1四半期の経常利益は前年同期比8%減。天候不順による客足の鈍化が影響したが、通期計画は据え置き。",
+      "sentiment": "negative", "metric_label": "1Q経常", "metric_value": "-8.0%",
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120260622578200.pdf"
+    }
+  ]
+}
